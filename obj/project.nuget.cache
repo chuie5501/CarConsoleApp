@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "peJqXNYlgkA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\GAMER\\Desktop\\Work Materials\\CarConsoleApp\\CarConsoleApp\\CarConsoleApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\GAMER\\.nuget\\packages\\consoletables\\2.7.0\\consoletables.2.7.0.nupkg.sha512",
+    "C:\\Users\\GAMER\\.nuget\\packages\\wcwidth\\1.0.0\\wcwidth.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
